@@ -1,5 +1,7 @@
 # SMS — Semantic Metamorphic Testing of REST APIs with a Persistence-State Oracle
 
+> **Interim Research Artifact Notice:** parts of this repository's documentation require correction or clarification, and submission status is being verified. This is not a peer-reviewed publication. Read [NOTICE.md](NOTICE.md) before relying on these materials.
+
 Replication package for the paper of the same name.
 
 ## Layout
