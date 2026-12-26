@@ -6,6 +6,10 @@ authors:
   - family-names: Joseph
     given-names: Albin
     orcid: "https://orcid.org/0009-0008-5086-6730"
+  - family-names: Joseph
+    given-names: Algin
+    orcid: "https://orcid.org/0009-0006-6084-8750"
+    affiliation: "Independent Researcher, Aluva, Kerala, India"
 license: MIT
 keywords: [metamorphic testing, REST API testing, test oracles, OpenAPI]
 preferred-citation:
@@ -15,4 +19,7 @@ preferred-citation:
     - family-names: Joseph
       given-names: Albin
       orcid: "https://orcid.org/0009-0008-5086-6730"
+    - family-names: Joseph
+      given-names: Algin
+      orcid: "https://orcid.org/0009-0006-6084-8750"
   status: submitted
