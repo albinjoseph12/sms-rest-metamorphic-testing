@@ -36,7 +36,7 @@ These are consistency checks. They do not validate the research design or its co
 * **Licensing.** The statements about the licence for data are inconsistent between the README and Zenodo and have not yet been resolved.
 
 ## 6. Use of generative AI
-Generative AI tools were used only to edit the manuscript and documentation (language, structure and formatting) and to prepare this notice; they made no contribution to the research, the experiments or the analysis. The released documentation contains no statement about their use. A more detailed disclosure of the tools used is being prepared.
+Generative AI tools contributed substantially to the research itself, including code, experiments, analysis and writing, and to the preparation of this notice. The released documentation contains no statement about their use. A more detailed disclosure of the tools used and of the respective human and AI contributions is being prepared.
 
 ## Records and next steps
 The original release history, DOI records and research artifacts are being retained to support transparency and traceability. This notice does not change any earlier release or result file. A versioned correction is planned. It is intended to list the affected claims and the basis for each correction, and to state where supporting records are not public.
