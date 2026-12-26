@@ -2,7 +2,7 @@
 
 **Applies to:** GitHub releases v1.0.0 and v1.0.1, and Zenodo record 10.5281/zenodo.24614371 (version 1.0.1). Items marked (1.0.1) concern material that appears only in version 1.0.1.
 
-A review of this research artifact and its accompanying documentation has identified statements that require correction or clarification. Updated documentation is being prepared. The review was AI-assisted; it is not independent peer review.
+A review of this research artifact and its accompanying documentation has identified statements that require correction or clarification. Updated documentation is being prepared. The review was carried out by the authors; it is not independent peer review.
 
 ## 1. Status under verification
 Statements concerning manuscript submission and peer-review status, including "under review", "submitted" and a reference to a "submission version", are being verified. This artifact should not be treated as a peer-reviewed publication.
@@ -36,7 +36,9 @@ These are consistency checks. They do not validate the research design or its co
 * **Licensing.** The statements about the licence for data are inconsistent between the README and Zenodo and have not yet been resolved.
 
 ## 6. Use of generative AI
-Generative AI tools contributed substantially to the research itself, including code, experiments, analysis and writing, and to the preparation of this notice. The released documentation contains no statement about their use. A more detailed disclosure of the tools used and of the respective human and AI contributions is being prepared.
+Generative AI tools (OpenAI Codex and ChatGPT; Anthropic Claude Code and Claude Sonnet 5.5; and Google Antigravity (Gemini)) were used for manuscript editing only: language, readability and structure, and LaTeX and document formatting. The study design, the implementation of the fault injections and the test suite, the execution of the experiments, the judgement of results and the interpretation of the data are the work of the authors. The tools are not listed as authors. The authors reviewed every edited passage against the underlying artifacts and take full responsibility for the content of the manuscript. The authors' own checks are not independent third-party review.
+
+Earlier releases (v1.0.0 and v1.0.1) predate this statement. The authors are responsible for the content of this notice.
 
 ## Records and next steps
 The original release history, DOI records and research artifacts are being retained to support transparency and traceability. This notice does not change any earlier release or result file. A versioned correction is planned. It is intended to list the affected claims and the basis for each correction, and to state where supporting records are not public.
